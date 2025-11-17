@@ -1,0 +1,16 @@
+<div class="max-w-md mx-auto mt-10 p-6 bg-white rounded-xl shadow-md space-y-4">
+  <button 
+    (click)="cambiarMvp()"
+    class="px-4 py-2 bg-blue-600 text-white font-semibold rounded-lg shadow hover:bg-blue-700 transition-colors duration-200"
+  >
+    Poner MVP
+  </button>
+
+  <div *ngIf="empleado" class="bg-gray-50 p-4 rounded-lg shadow-inner space-y-2">
+    <p><span class="font-semibold">ID:</span> {{ empleado.idEmpleado }}</p>
+    <p><span class="font-semibold">Apellido:</span> {{ empleado.apellido }}</p>
+    <p><span class="font-semibold">Oficio:</span> {{ empleado.oficio }}</p>
+    <p><span class="font-semibold">Salario:</span> {{ empleado.salario }}</p>
+    <p><span class="font-semibold">Director:</span> {{ empleado.director }}</p>
+  </div>
+</div>

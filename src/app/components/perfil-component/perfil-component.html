@@ -1,0 +1,27 @@
+<div class="max-w-md mx-auto bg-white shadow-lg rounded-lg p-6 mt-6">
+  @if (empleado) {
+  <h2 class="text-2xl font-bold text-gray-800 mb-4">Perfil del Empleado</h2>
+  <ul class="space-y-2">
+    <li class="flex justify-between bg-gray-100 px-4 py-2 rounded">
+      <span class="font-semibold text-gray-700">ID:</span> 
+      <span class="text-gray-900">{{ empleado.idEmpleado }}</span>
+    </li>
+    <li class="flex justify-between bg-gray-100 px-4 py-2 rounded">
+      <span class="font-semibold text-gray-700">Apellido:</span> 
+      <span class="text-gray-900">{{ empleado.apellido }}</span>
+    </li>
+    <li class="flex justify-between bg-gray-100 px-4 py-2 rounded">
+      <span class="font-semibold text-gray-700">Oficio:</span> 
+      <span class="text-gray-900">{{ empleado.oficio }}</span>
+    </li>
+    <li class="flex justify-between bg-gray-100 px-4 py-2 rounded">
+      <span class="font-semibold text-gray-700">Salario:</span> 
+      <span class="text-gray-900">{{ empleado.salario }}</span>
+    </li>
+    <li class="flex justify-between bg-gray-100 px-4 py-2 rounded">
+      <span class="font-semibold text-gray-700">Director:</span> 
+      <span class="text-gray-900">{{ empleado.director }}</span>
+    </li>
+  </ul>
+  }
+</div>

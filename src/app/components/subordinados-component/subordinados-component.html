@@ -1,0 +1,24 @@
+<div class="max-w-3xl mx-auto mt-10 p-6 bg-white rounded-xl shadow-md space-y-6">
+    <h2 class="text-2xl font-bold text-gray-800 border-b pb-2 mb-4">Subordinados</h2>
+
+    <div class="space-y-4">
+        <h2 class="text-xl font-semibold text-blue-600">MVP</h2>
+        <div *ngIf="mvp" class="bg-gray-50 p-4 rounded-lg shadow-inner space-y-2">
+            <p><span class="font-semibold">ID:</span> {{ mvp.idEmpleado }}</p>
+            <p><span class="font-semibold">Apellido:</span> {{ mvp.apellido }}</p>
+            <p><span class="font-semibold">Oficio:</span> {{ mvp.oficio }}</p>
+            <p><span class="font-semibold">Salario:</span> {{ mvp.salario }}</p>
+            <p><span class="font-semibold">Director:</span> {{ mvp.director }}</p>
+        </div>
+    </div>
+
+    <div class="space-y-4">
+        @for (subordinado of subordinados; track $index) {
+            <app-empleado-component 
+                [empleado]="subordinado" 
+                (setMVP)="cambiarMvp($event)"
+                class="block"
+            ></app-empleado-component>
+        }
+    </div>
+</div>
